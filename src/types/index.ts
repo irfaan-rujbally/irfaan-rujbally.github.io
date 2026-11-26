@@ -48,6 +48,8 @@ export type Degree = {
   subtitle?: Localized;
   institution: string;
   institutionUrl?: string;
+  /** Areas of study, rendered as chips under the subtitle. */
+  focus?: Localized<string[]>;
   /** Path under public/logos/org/. Falls back to an <OrgMark> monogram when absent. */
   logo?: string;
   /** Institution's brand colour, as a CSS colour. Tints the card at low opacity. */

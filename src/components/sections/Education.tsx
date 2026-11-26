@@ -4,6 +4,7 @@ import { education } from '@/data/education';
 import { SectionShell } from '@/components/layout/SectionShell';
 import { Reveal } from '@/components/ui/Reveal';
 import { OrgLogo } from '@/components/ui/OrgLogo';
+import { Chip } from '@/components/ui/Chip';
 import { useLocale } from '@/hooks/useLocale';
 
 /** What the footer note is *about*, so the icon reads as meaning rather than decoration. */
@@ -89,6 +90,16 @@ export const Education = () => {
 
                 {degree.subtitle !== undefined ? (
                   <p className="mt-2.5 text-caption text-ink-faint">{l(degree.subtitle)}</p>
+                ) : null}
+
+                {degree.focus !== undefined ? (
+                  <ul className="mt-3 flex flex-wrap gap-1.5" aria-label={t.education.focus}>
+                    {l(degree.focus).map((area) => (
+                      <li key={area}>
+                        <Chip>{area}</Chip>
+                      </li>
+                    ))}
+                  </ul>
                 ) : null}
 
                 <div className="mt-4 mb-auto">

@@ -45,7 +45,10 @@ export const injectStructuredData = (): void => {
           },
         }
       : {}),
-    knowsAbout: skills.map((skill) => skill.name),
+    knowsAbout: [
+      ...skills.map((skill) => skill.name),
+      ...education.flatMap((degree) => degree.focus?.en ?? []),
+    ],
     ...(sameAs.length > 0 ? { sameAs } : {}),
   };
 

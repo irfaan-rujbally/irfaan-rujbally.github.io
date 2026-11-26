@@ -83,11 +83,13 @@ export const profile = {
     en: [
       "I'm a software engineer based in Phoenix, Mauritius. I build web applications that hold up — the kind where the architecture still makes sense two years and three feature requests later.",
       "My route here ran through France: a BTS in Mauritius, then a Computer Science degree at SUPINFO and a Master's in MIAGE at Polytech Lyon, followed by a year of digital engineering and teaching at Université Claude Bernard Lyon 1. I came home in 2022 and have been building for Mauritian companies since — most recently at RT Knits and now at XEFI, where I build Laravel and React applications and set up AI environments that automate software development and team management.",
+      "MIAGE also means I'm not only a developer. The degree pairs software engineering with business management, business intelligence and decision support, and my specialisation, Health Information & Management Systems (SIGS), covered hospital and health information systems, health data, the standards healthcare software is built to, and the law around it. So when a project touches medical software or reporting for managers, I already speak the language of the people who will use it.",
       "What that adds up to: European engineering standards, Mauritian availability, and someone who works comfortably in English and French. If you have a product to build, I'd like to hear about it.",
     ],
     fr: [
       'Ingénieur logiciel basé à Phoenix, à Maurice, je construis des applications web qui tiennent la route : de celles dont l’architecture garde tout son sens deux ans et trois demandes d’évolution plus tard.',
       'Mon parcours m’a mené en France : après un BTS à Maurice, j’ai obtenu un bachelor en informatique à SUPINFO puis un master MIAGE à Polytech Lyon, avant de passer une année à l’Université Claude Bernard Lyon 1 comme ingénieur techno-pédagogique. Rentré à Maurice en 2022, je travaille depuis pour des entreprises mauriciennes : d’abord chez RT Knits, aujourd’hui chez XEFI, où je développe des applications Laravel et React et mets en place des environnements IA qui automatisent le développement logiciel et la gestion d’équipe.',
+      'Le MIAGE fait aussi de moi plus qu’un développeur. Ce master associe le génie logiciel à la gestion des entreprises, à l’informatique décisionnelle et à l’aide à la décision, et ma spécialité, le parcours Systèmes d’information de gestion de santé (SIGS), portait sur les systèmes d’information hospitaliers et de santé, les données de santé, les normes du logiciel médical et le droit qui l’encadre. Quand un projet touche au logiciel médical ou au pilotage d’une activité, je parle déjà la langue de ceux qui vont l’utiliser.',
       'En résumé : les standards d’ingénierie européens, la disponibilité d’un développeur basé à Maurice et une aisance égale en français et en anglais. Vous avez un produit à construire ? Parlons-en.',
     ],
   } as Localized<string[]>,
@@ -117,7 +119,7 @@ export const seo = {
   siteName: 'Irfaan Rujbally',
   title: 'Irfaan Rujbally — Software Engineer | Web & Mobile Apps, Mauritius',
   description:
-    'Software engineer in Mauritius building scalable web and mobile applications. Laravel, React, TypeScript, Vue, C# and React Native. Trained in France, available for projects worldwide.',
+    'Software engineer in Mauritius building scalable web and mobile applications. Laravel, React, TypeScript, Vue, C# and React Native. MIAGE-trained in France in business IS, BI and health information systems; available for projects worldwide.',
   /** TODO: set to the final deployed URL before going live. */
   url: 'https://irfaan-rujbally.github.io/',
   ogImage: 'og-image.png',

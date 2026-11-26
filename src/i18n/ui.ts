@@ -9,7 +9,7 @@ const en = {
   meta: {
     title: 'Irfaan Rujbally — AI Software Engineer | Web & Mobile Apps, Mauritius',
     description:
-      'Software engineer in Mauritius building scalable web and mobile applications. Laravel, React, TypeScript, Vue, C# and React Native. Trained in France, available for projects worldwide.',
+      'Software engineer in Mauritius building scalable web and mobile applications. Laravel, React, TypeScript, Vue, C# and React Native. MIAGE-trained in France in business IS, BI and health information systems; available for projects worldwide.',
   },
   sections: {
     hero: 'Top',
@@ -50,7 +50,7 @@ const en = {
     basedIn: 'Based in',
     languages: 'Languages',
     education: 'Education',
-    educationValue: 'MSc MIAGE — Polytech Lyon, France',
+    educationValue: 'MSc MIAGE, Health IS track — Polytech Lyon, France',
     experience: 'Experience',
     experienceValue: 'Since 2015 — Mauritius & France',
     outsideWork: 'Outside work',
@@ -93,6 +93,7 @@ const en = {
   education: {
     eyebrow: 'Education',
     heading: 'Trained in Mauritius and France.',
+    focus: 'Areas of study',
   },
   projects: {
     eyebrow: 'Selected work',
@@ -178,7 +179,7 @@ const fr: UiStrings = {
   meta: {
     title: 'Irfaan Rujbally — Concepteur d’application IA | Applications web et mobiles, Maurice',
     description:
-      'Ingénieur logiciel basé à Maurice, je conçois des applications web et mobiles évolutives avec Laravel, React, TypeScript, Vue, C# et React Native. Formé en France, disponible pour des projets dans le monde entier.',
+      'Ingénieur logiciel basé à Maurice, je conçois des applications web et mobiles évolutives avec Laravel, React, TypeScript, Vue, C# et React Native. Diplômé d’un master MIAGE en France (systèmes d’information de gestion, BI et SI de santé), disponible pour des projets dans le monde entier.',
   },
   sections: {
     hero: 'Haut de page',
@@ -219,7 +220,7 @@ const fr: UiStrings = {
     basedIn: 'Basé à',
     languages: 'Langues',
     education: 'Formation',
-    educationValue: 'Master MIAGE — Polytech Lyon, France',
+    educationValue: 'Master MIAGE, parcours SI de santé — Polytech Lyon, France',
     experience: 'Expérience',
     experienceValue: 'Depuis 2015, à Maurice et en France',
     outsideWork: 'Centres d’intérêt',
@@ -263,6 +264,7 @@ const fr: UiStrings = {
   education: {
     eyebrow: 'Formation',
     heading: 'Formé à Maurice et en France.',
+    focus: 'Domaines étudiés',
   },
   projects: {
     eyebrow: 'Réalisations',
